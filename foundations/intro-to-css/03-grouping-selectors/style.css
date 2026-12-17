@@ -1,1 +1,14 @@
 /* Add CSS Styling */
+.cool{
+    background-color: hsl(0, 0%, 0%);
+    color: hsl(0, 0%, 100%);
+}
+
+.beans{
+    background-color: hsl(53, 100%, 66%);
+}
+
+.cool.beans{
+    font-size: 28px;
+    font-family: Helvetica, "Times New Roman", sans-serif;
+}
